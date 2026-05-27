@@ -1,4 +1,4 @@
-html_cute_content = """<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
@@ -504,6 +504,7 @@ html_cute_content = """<!DOCTYPE html>
 </head>
 <body>
 
+    <!-- Header Navigation -->
     <header>
         <div class="nav-container">
             <div class="logo">cuongdm<span>.io</span></div>
@@ -516,6 +517,7 @@ html_cute_content = """<!DOCTYPE html>
         </div>
     </header>
 
+    <!-- Hero / About Section -->
     <section id="about" class="hero">
         <div class="container hero-grid">
             <div class="hero-text">
@@ -533,11 +535,13 @@ html_cute_content = """<!DOCTYPE html>
             </div>
             <div class="hero-avatar-wrapper">
                 <div class="avatar-bg-blob"></div>
+                <!-- Khung ảnh bo góc tròn xoe, bạn chỉ cần thay link ảnh vào đây nhé -->
                 <img class="hero-avatar" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&h=300&q=80" alt="Đinh Mạnh Cường">
             </div>
         </div>
     </section>
 
+    <!-- Experience Section -->
     <section id="experience">
         <div class="container">
             <h2 class="section-title">Kinh nghiệm của mình</h2>
@@ -597,6 +601,7 @@ html_cute_content = """<!DOCTYPE html>
         </div>
     </section>
 
+    <!-- Projects Section -->
     <section id="projects">
         <div class="container">
             <h2 class="section-title">Các dự án nhỏ</h2>
@@ -639,6 +644,7 @@ html_cute_content = """<!DOCTYPE html>
         </div>
     </section>
 
+    <!-- Skills Section -->
     <section id="skills">
         <div class="container">
             <h2 class="section-title">Kỹ năng của mình</h2>
@@ -682,6 +688,7 @@ html_cute_content = """<!DOCTYPE html>
         </div>
     </section>
 
+    <!-- Education & Extracurriculars Section -->
     <section id="education-extracurricular">
         <div class="container split-grid">
             
@@ -716,6 +723,7 @@ html_cute_content = """<!DOCTYPE html>
         </div>
     </section>
 
+    <!-- Contact Footer -->
     <footer>
         <div class="container">
             <h2 class="section-title" style="margin-bottom: 25px;">Kết nối với mình nhé</h2>
@@ -733,9 +741,3 @@ html_cute_content = """<!DOCTYPE html>
 
 </body>
 </html>
-"""
-
-with open("portfolio-cute-dinhmanhcuong.html", "w", encoding="utf-8") as f:
-    f.write(html_cute_content)
-
-print("Cute HTML file successfully generated.")
